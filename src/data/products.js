@@ -1,335 +1,876 @@
-const img = (id) =>
-  `https://unsplash.com{id}?auto=format&fit=crop&w=1000&q=85`
-
 export const products = [
-  // KING-SIZE BEDS
   {
-    id: "bed-oslo-king",
-    name: "Oslo Solid White Oak King Bed",
-    category: "bedroom",
-    price: 2695,
-    originalPrice: 3195,
-    rating: 4.9,
-    reviews: 118,
-    inStock: true,
-    featured: true,
-    bestseller: true,
-    dimensions: "82 W × 88 D × 42 H in",
-    description:
-      "Handcrafted from kiln-dried solid white oak with a warm satin finish. Architectural lines, tapered legs, and a generous headboard make this the centerpiece of a tranquil primary suite.",
-    image: img("1505693416388-ac5ce068fe85"),
-    images: [
-      img("1505693416388-ac5ce068fe85"),
-      img("1616594039964-ae9021a400a0"),
+    "id": "bed-oslo-king",
+    "name": "Oslo Solid White Oak King Bed",
+    "category": "bedroom",
+    "price": 2695,
+    "originalPrice": 3195,
+    "rating": 4.9,
+    "reviews": 118,
+    "inStock": true,
+    "featured": true,
+    "bestseller": true,
+    "dimensions": "82 W × 88 D × 42 H in",
+    "description": "Handcrafted from kiln-dried solid white oak with a warm satin finish. Architectural lines, tapered legs, and a generous headboard make this the centerpiece of a tranquil primary suite.",
+    "image": "/images/bed-oslo-king-1.jpg",
+    "images": [
+      "/images/bed-oslo-king-1.jpg",
+      "/images/bed-oslo-king-2.jpg"
     ],
-    sizes: ["Standard", "Large"],
-    features: [
+    "sizes": [
+      "Standard",
+      "Large"
+    ],
+    "features": [
       "Kiln-dried solid white oak structural frame",
       "Warm satin finish, low-VOC oils",
       "Complimentary white-glove in-room assembly",
       "10-year structural craftsmanship warranty",
-      "Made in our North Carolina workshop",
+      "Made in our North Carolina workshop"
     ],
-    specifications: {
-      Dimensions: "82 W × 88 D × 42 H in",
-      Warranty: "10 Years",
-      Delivery: "Free White-Glove",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "82 W × 88 D × 42 H in",
+      "Warranty": "10 Years",
+      "Delivery": "Free White-Glove",
+      "Origin": "Made in North Carolina"
     },
-    colors: [
-      { name: "White Oak", hex: "#D2C7B8" },
-      { name: "Walnut", hex: "#5C4033" },
-      { name: "Satin Espresso", hex: "#3D332A" },
-    ],
+    "colors": [
+      {
+        "name": "White Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      },
+      {
+        "name": "Satin Espresso",
+        "hex": "#3D332A"
+      }
+    ]
   },
   {
-    id: "bed-sienna-king",
-    name: "Sienna Bouclé King Bed",
-    category: "bedroom",
-    price: 2995,
-    originalPrice: 3495,
-    rating: 4.8,
-    reviews: 94,
-    inStock: true,
-    featured: true,
-    dimensions: "84 W × 89 D × 46 H in",
-    description:
-      "Deep channel-tufted headboard upholstered in tactile bouclé fabric, resting on a solid hardwood frame. Inviting, textural, and soft to the touch.",
-    image: img("1522771739844-6a9f6d5f14af"),
-    images: [
-      img("1522771739844-6a9f6d5f14af"),
-      img("1560448204-603b3fc33ddc"),
+    "id": "bed-sienna-king",
+    "name": "Sienna Bouclé King Bed",
+    "category": "bedroom",
+    "price": 2995,
+    "originalPrice": 3495,
+    "rating": 4.8,
+    "reviews": 94,
+    "inStock": true,
+    "featured": true,
+    "dimensions": "84 W × 89 D × 46 H in",
+    "description": "Deep channel-tufted headboard upholstered in tactile bouclé fabric, resting on a solid hardwood frame. Inviting, textural, and soft to the touch.",
+    "image": "/images/bed-sienna-king-1.jpg",
+    "images": [
+      "/images/bed-sienna-king-1.jpg",
+      "/images/bed-sienna-king-2.jpg"
     ],
-    sizes: ["Standard", "Large"],
-    features: [
+    "sizes": [
+      "Standard",
+      "Large"
+    ],
+    "features": [
       "Solid kiln-dried hardwood frame",
       "Channel-tufted bouclé upholstery",
       "Removable slipcover option",
       "Complimentary white-glove assembly",
-      "10-year structural warranty",
+      "10-year structural warranty"
     ],
-    specifications: {
-      Dimensions: "84 W × 89 D × 46 H in",
-      Warranty: "10 Years",
-      Delivery: "Free White-Glove",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "84 W × 89 D × 46 H in",
+      "Warranty": "10 Years",
+      "Delivery": "Free White-Glove",
+      "Origin": "Made in North Carolina"
     },
-    colors: [
-      { name: "Oatmeal Bouclé", hex: "#E6DFD5" },
-      { name: "Sandstone", hex: "#EBE2D4" },
-      { name: "Alabaster", hex: "#F5EFE6" },
-    ],
+    "colors": [
+      {
+        "name": "Oatmeal Bouclé",
+        "hex": "#E6DFD5"
+      },
+      {
+        "name": "Sandstone",
+        "hex": "#EBE2D4"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
   },
   {
-    id: "bed-voss-king",
-    name: "Voss Walnut Platform King Bed",
-    category: "bedroom",
-    price: 2395,
-    rating: 4.7,
-    reviews: 67,
-    inStock: true,
-    dimensions: "81 W × 87 D × 40 H in",
-    description:
-      "Low-profile walnut platform with clean mitered joinery and no box spring required. Minimalist, grounded, and ready to sleep.",
-    image: img("1540518614846-7eded433c457"),
-    images: [
-      img("1540518614846-7eded433c457"),
-      img("1595526114035-0d45ed16cfbf"),
+    "id": "bed-voss-king",
+    "name": "Voss Walnut Platform King Bed",
+    "category": "bedroom",
+    "price": 2395,
+    "rating": 4.7,
+    "reviews": 67,
+    "inStock": true,
+    "dimensions": "81 W × 87 D × 40 H in",
+    "description": "Low-profile walnut platform with clean mitered joinery and no box spring required. Minimalist, grounded, and ready to sleep.",
+    "image": "/images/bed-voss-king-1.jpg",
+    "images": [
+      "/images/bed-voss-king-1.jpg",
+      "/images/bed-voss-king-2.jpg"
     ],
-    sizes: ["Standard", "Large"],
-    features: [
+    "sizes": [
+      "Standard",
+      "Large"
+    ],
+    "features": [
       "Solid walnut platform frame",
       "Mitered corner joinery",
       "No box spring needed",
       "White-glove delivery available",
-      "Lifetime structural warranty",
+      "Lifetime structural warranty"
     ],
-    specifications: {
-      Dimensions: "81 W × 87 D × 40 H in",
-      Warranty: "Lifetime",
-      Delivery: "White-Glove Available",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "81 W × 87 D × 40 H in",
+      "Warranty": "Lifetime",
+      "Delivery": "White-Glove Available",
+      "Origin": "Made in North Carolina"
     },
-    colors: [{ name: "Walnut", hex: "#5C4033" }],
+    "colors": [
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
   },
   {
-    id: "bed-nova-king",
-    name: "Nova Canopy King Bed",
-    category: "bedroom",
-    price: 3895,
-    rating: 4.8,
-    reviews: 39,
-    inStock: true,
-    featured: true,
-    dimensions: "86 W × 92 D × 84 H in",
-    description:
-      "Four-poster canopy bed in solid walnut with tapered posts and architectural presence.",
-    image: img("1618773928121-c32242e63f39"),
-    images: [
-      img("1618773928121-c32242e63f39"),
-      img("1616486338812-3dadae4b4ace"),
+    "id": "bed-nova-king",
+    "name": "Nova Canopy King Bed",
+    "category": "bedroom",
+    "price": 3895,
+    "rating": 4.8,
+    "reviews": 39,
+    "inStock": true,
+    "featured": true,
+    "dimensions": "86 W × 92 D × 84 H in",
+    "description": "Four-poster canopy bed in solid walnut with tapered posts and architectural presence.",
+    "image": "/images/bed-nova-king-1.jpg",
+    "images": [
+      "/images/bed-nova-king-1.jpg",
+      "/images/bed-nova-king-2.jpg"
     ],
-    sizes: ["Standard", "Large"],
-    features: [
+    "sizes": [
+      "Standard",
+      "Large"
+    ],
+    "features": [
       "Solid walnut four-poster frame",
       "Tapered canopy posts",
       "White-glove assembly included",
-      "10-year structural warranty",
+      "10-year structural warranty"
     ],
-    specifications: {
-      Dimensions: "86 W × 92 D × 84 H in",
-      Warranty: "10 Years",
-      Delivery: "Free White-Glove",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "86 W × 92 D × 84 H in",
+      "Warranty": "10 Years",
+      "Delivery": "Free White-Glove",
+      "Origin": "Made in North Carolina"
     },
-    colors: [{ name: "Walnut", hex: "#5C4033" }],
+    "colors": [
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
   },
-
-  // MODULAR SOFAS & SEATING
   {
-    id: "sofa-ember-sofa",
-    name: "Ember Three-Seat Sofa",
-    category: "living-room",
-    price: 3495,
-    originalPrice: 4195,
-    rating: 4.9,
-    reviews: 142,
-    inStock: true,
-    featured: true,
-    bestseller: true,
-    dimensions: "90 W × 38 D × 32 H in",
-    description:
-      "Deep-seated modular sofa with loose back cushions and performance linen upholstery. Built for lounging, styled for entertaining.",
-    image: img("1555041469-a586c61ea9bc"),
-    images: [
-      img("1555041469-a586c61ea9bc"),
-      img("1586023492125-27b2c045efd7"),
+    "id": "sofa-ember-sofa",
+    "name": "Ember Three-Seat Sofa",
+    "category": "living-room",
+    "price": 3495,
+    "originalPrice": 4195,
+    "rating": 4.9,
+    "reviews": 142,
+    "inStock": true,
+    "featured": true,
+    "bestseller": true,
+    "dimensions": "90 W × 38 D × 32 H in",
+    "description": "Deep-seated modular sofa with loose back cushions and performance linen upholstery. Built for lounging, styled for entertaining.",
+    "image": "/images/sofa-ember-sofa-1.jpg",
+    "images": [
+      "/images/sofa-ember-sofa-1.jpg",
+      "/images/sofa-ember-sofa-2.jpg"
     ],
-    sizes: ["Three-Seat", "Four-Seat"],
-    features: [
+    "sizes": [
+      "Three-Seat",
+      "Four-Seat"
+    ],
+    "features": [
       "Solid hardwood frame with sinuous springs",
       "Down-blend loose back cushions",
       "Performance linen upholstery",
       "Modular sectional compatible",
-      "White-glove assembly included",
+      "White-glove assembly included"
     ],
-    specifications: {
-      Dimensions: "90 W × 38 D × 32 H in",
-      Warranty: "10 Years",
-      Delivery: "Free White-Glove",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "90 W × 38 D × 32 H in",
+      "Warranty": "10 Years",
+      "Delivery": "Free White-Glove",
+      "Origin": "Made in North Carolina"
     },
-    colors: [
-      { name: "Oatmeal Linen", hex: "#E6DFD5" },
-      { name: "Sandstone", hex: "#EBE2D4" },
-      { name: "Alabaster", hex: "#F5EFE6" },
-    ],
+    "colors": [
+      {
+        "name": "Oatmeal Linen",
+        "hex": "#E6DFD5"
+      },
+      {
+        "name": "Sandstone",
+        "hex": "#EBE2D4"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
   },
   {
-    id: "sofa-marble-sofa",
-    name: "Marble Chaise Sectional",
-    category: "living-room",
-    price: 4895,
-    rating: 4.8,
-    reviews: 86,
-    inStock: true,
-    featured: true,
-    dimensions: "118 W × 76 D × 34 H in",
-    description:
-      "Reversible chaise sectional with deep seating and crisp architectural lines. Chaise mounts on either side.",
-    image: img("1493663284031-b7e3aefcae8e"),
-    images: [
-      img("1493663284031-b7e3aefcae8e"),
-      img("1600210492486-724fe5c67fb0"),
+    "id": "sofa-marble-sofa",
+    "name": "Marble Chaise Sectional",
+    "category": "living-room",
+    "price": 4895,
+    "rating": 4.8,
+    "reviews": 86,
+    "inStock": true,
+    "featured": true,
+    "dimensions": "118 W × 76 D × 34 H in",
+    "description": "Reversible chaise sectional with deep seating and crisp architectural lines. Chaise mounts on either side.",
+    "image": "/images/sofa-marble-sofa-1.jpg",
+    "images": [
+      "/images/sofa-marble-sofa-1.jpg",
+      "/images/sofa-marble-sofa-2.jpg"
     ],
-    sizes: ["Left Chaise", "Right Chaise"],
-    features: [
+    "sizes": [
+      "Left Chaise",
+      "Right Chaise"
+    ],
+    "features": [
       "Reversible chaise mount",
       "Down-blend seat and back cushions",
       "Performance linen upholstery",
       "Solid hardwood frame",
-      "White-glove delivery available",
+      "White-glove delivery available"
     ],
-    specifications: {
-      Dimensions: "118 W × 76 D × 34 H in",
-      Warranty: "10 Years",
-      Delivery: "White-Glove Available",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "118 W × 76 D × 34 H in",
+      "Warranty": "10 Years",
+      "Delivery": "White-Glove Available",
+      "Origin": "Made in North Carolina"
     },
-    colors: [{ name: "Oatmeal Linen", hex: "#E6DFD5" }],
+    "colors": [
+      {
+        "name": "Oatmeal Linen",
+        "hex": "#E6DFD5"
+      }
+    ]
   },
   {
-    id: "sofa-cedar-loveseat",
-    name: "Cedar Armchair",
-    category: "living-room",
-    price: 1495,
-    rating: 4.7,
-    reviews: 51,
-    inStock: true,
-    dimensions: "34 W × 38 D × 32 H in",
-    description:
-      "Single-seat armchair with rolled arms and a deep seat. Ideal for reading corners and small living rooms.",
-    image: img("1567538096630-e0c55bd6374c"),
-    images: [
-      img("1567538096630-e0c55bd6374c"),
-      img("1598300042247-d088f8ab3a91"),
+    "id": "sofa-cedar-loveseat",
+    "name": "Cedar Armchair",
+    "category": "living-room",
+    "price": 1495,
+    "rating": 4.7,
+    "reviews": 51,
+    "inStock": true,
+    "dimensions": "34 W × 38 D × 32 H in",
+    "description": "Single-seat armchair with rolled arms and a deep seat. Ideal for reading corners and small living rooms.",
+    "image": "/images/sofa-cedar-loveseat-1.jpg",
+    "images": [
+      "/images/sofa-cedar-loveseat-1.jpg",
+      "/images/sofa-cedar-loveseat-2.jpg"
     ],
-    sizes: ["Standard"],
-    features: [
+    "sizes": [
+      "Standard"
+    ],
+    "features": [
       "Solid hardwood frame",
       "Rolled arm silhouette",
       "Down-blend seat cushion",
-      "Performance linen upholstery",
+      "Performance linen upholstery"
     ],
-    specifications: {
-      Dimensions: "34 W × 38 D × 32 H in",
-      Warranty: "10 Years",
-      Delivery: "Free White-Glove",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "34 W × 38 D × 32 H in",
+      "Warranty": "10 Years",
+      "Delivery": "Free White-Glove",
+      "Origin": "Made in North Carolina"
     },
-    colors: [
-      { name: "Oatmeal Linen", hex: "#E6DFD5" },
-      { name: "Alabaster", hex: "#F5EFE6" },
-    ],
+    "colors": [
+      {
+        "name": "Oatmeal Linen",
+        "hex": "#E6DFD5"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
   },
-
-  // DINING & TABLES
   {
-    id: "table-olive-dining",
-    name: "Olive Solid Oak Dining Table",
-    category: "dining-tables",
-    price: 3195,
-    originalPrice: 3895,
-    rating: 4.9,
-    reviews: 105,
-    inStock: true,
-    featured: true,
-    bestseller: true,
-    dimensions: "72 W × 40 D × 30 H in",
-    description:
-      "Solid white oak trestle dining table with benches or chairs. Thick tabletop, tapered legs, and a warm satin finish.",
-    image: img("1617806118233-18e1de247200"),
-    images: [
-      img("1617806118233-18e1de247200"),
-      img("1615066390971-03e4e1c36ddf"),
+    "id": "table-olive-dining",
+    "name": "Olive Solid Oak Dining Table",
+    "category": "dining-tables",
+    "price": 3195,
+    "originalPrice": 3895,
+    "rating": 4.9,
+    "reviews": 105,
+    "inStock": true,
+    "featured": true,
+    "bestseller": true,
+    "dimensions": "72 W × 40 D × 30 H in",
+    "description": "Solid white oak trestle dining table with benches or chairs. Thick tabletop, tapered legs, and a warm satin finish.",
+    "image": "/images/table-olive-dining-1.jpg",
+    "images": [
+      "/images/table-olive-dining-1.jpg",
+      "/images/table-olive-dining-2.jpg"
     ],
-    sizes: ["60 in", "72 in", "84 in"],
-    features: [
+    "sizes": [
+      "60 in",
+      "72 in",
+      "84 in"
+    ],
+    "features": [
       "Solid white oak tabletop",
       "Trestle base with tapered legs",
       "Extension leaves available",
       "Complimentary white-glove assembly",
-      "10-year structural warranty",
+      "10-year structural warranty"
     ],
-    specifications: {
-      Dimensions: "72 W × 40 D × 30 H in",
-      Warranty: "10 Years",
-      Delivery: "Free White-Glove",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "72 W × 40 D × 30 H in",
+      "Warranty": "10 Years",
+      "Delivery": "Free White-Glove",
+      "Origin": "Made in North Carolina"
     },
-    colors: [
-      { name: "White Oak", hex: "#D2C7B8" },
-      { name: "Walnut", hex: "#5C4033" },
-    ],
+    "colors": [
+      {
+        "name": "White Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
   },
-
-  // COFFEE TABLES
   {
-    id: "table-cerulean-coffee",
-    name: "Cerulean Marble Coffee Table",
-    category: "coffee-tables",
-    price: 2195,
-    rating: 4.8,
-    reviews: 73,
-    inStock: true,
-    dimensions: "48 W × 26 D × 18 H in",
-    description:
-      "White marble top set in a brushed brass base with tapered oak legs. Statement centerpiece for any living room.",
-    image: img("1533090481720-856c6e3c1fdc"),
-    images: [
-      img("1533090481720-856c6e3c1fdc"),
-      img("1618220179428-22790b461013"),
+    "id": "table-cerulean-coffee",
+    "name": "Cerulean Marble Coffee Table",
+    "category": "coffee-tables",
+    "price": 2195,
+    "rating": 4.8,
+    "reviews": 73,
+    "inStock": true,
+    "dimensions": "48 W × 26 D × 18 H in",
+    "description": "White marble top set in a brushed brass base with tapered oak legs. Statement centerpiece for any living room.",
+    "image": "/images/table-cerulean-coffee-1.jpg",
+    "images": [
+      "/images/table-cerulean-coffee-1.jpg",
+      "/images/table-cerulean-coffee-2.jpg"
     ],
-    sizes: ["48 in", "60 in"],
-    features: [
+    "sizes": [
+      "48 in",
+      "60 in"
+    ],
+    "features": [
       "White marble tabletop",
       "Brushed brass base",
       "Tapered solid oak legs",
-      "Ready to assemble",
+      "Ready to assemble"
     ],
-    specifications: {
-      Dimensions: "48 W × 26 D × 18 H in",
-      Warranty: "5 Years",
-      Delivery: "Standard Delivery",
-      Origin: "Made in North Carolina",
+    "specifications": {
+      "Dimensions": "48 W × 26 D × 18 H in",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
     },
-    colors: [{ name: "Marble & Brass", hex: "#FFFFFF" }],
+    "colors": [
+      {
+        "name": "Marble & Brass",
+        "hex": "#FFFFFF"
+      }
+    ]
   },
   {
-    id: "table-ember-coffee",
-    name: "Ember Coffee Table",
-    category: "coffee-tables",
-    price: 1695,
-    rating: 4.7,
-    reviews: 57,
-    inStock: true,
+    "id": "table-ember-coffee",
+    "name": "Ember Coffee Table",
+    "category": "coffee-tables",
+    "price": 1695,
+    "rating": 4.7,
+    "reviews": 57,
+    "inStock": true,
+    "dimensions": "44 W × 22 D × 16 H in",
+    "description": "Low solid oak coffee table with a warm satin finish and tapered legs.",
+    "image": "/images/table-ember-coffee-1.jpg",
+    "images": [
+      "/images/table-ember-coffee-1.jpg",
+      "/images/table-ember-coffee-2.jpg"
+    ],
+    "sizes": [
+      "44 in",
+      "56 in"
+    ],
+    "features": [
+      "Solid oak construction",
+      "Warm satin finish",
+      "Tapered legs"
+    ],
+    "specifications": {
+      "Dimensions": "44 W × 22 D × 16 H in",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "White Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
+  },
+  {
+    "id": "table-saffron-end",
+    "name": "Saffron End Table",
+    "category": "coffee-tables",
+    "price": 795,
+    "rating": 4.6,
+    "reviews": 29,
+    "inStock": true,
+    "dimensions": "20 W × 20 D × 24 H in",
+    "description": "Square end table in solid walnut with a warm satin finish. Perfect beside a sofa or armchair.",
+    "image": "/images/table-saffron-end-1.jpg",
+    "images": [
+      "/images/table-saffron-end-1.jpg",
+      "/images/table-saffron-end-2.jpg"
+    ],
+    "sizes": [
+      "Standard"
+    ],
+    "features": [
+      "Solid walnut construction",
+      "Warm satin finish",
+      "Square silhouette"
+    ],
+    "specifications": {
+      "Dimensions": "20 W × 20 D × 24 H in",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
+  },
+  {
+    "id": "desk-cedar-desk",
+    "name": "Cedar Writing Desk",
+    "category": "office",
+    "price": 1895,
+    "rating": 4.7,
+    "reviews": 44,
+    "inStock": true,
+    "dimensions": "54 W × 24 D × 30 H in",
+    "description": "Compact writing desk with a single drawer and tapered oak legs. Ideal for home offices and quiet corners.",
+    "image": "/images/desk-cedar-desk-1.jpg",
+    "images": [
+      "/images/desk-cedar-desk-1.jpg",
+      "/images/desk-cedar-desk-2.jpg"
+    ],
+    "sizes": [
+      "54 in",
+      "60 in"
+    ],
+    "features": [
+      "Solid oak frame",
+      "Single soft-close drawer",
+      "Tapered legs",
+      "White-glove assembly available"
+    ],
+    "specifications": {
+      "Dimensions": "54 W × 24 D × 30 H in",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "White Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
+  },
+  {
+    "id": "desk-cinder-stool",
+    "name": "Cinder Bar Stool",
+    "category": "office",
+    "price": 595,
+    "rating": 4.5,
+    "reviews": 38,
+    "inStock": true,
+    "dimensions": "18 W × 18 D × 30 H in",
+    "description": "Solid wood bar stool with a saddle seat and footrest. Counter-height and bar-height available.",
+    "image": "/images/desk-cinder-stool-1.jpg",
+    "images": [
+      "/images/desk-cinder-stool-1.jpg",
+      "/images/desk-cinder-stool-2.jpg"
+    ],
+    "sizes": [
+      "Counter Height",
+      "Bar Height"
+    ],
+    "features": [
+      "Solid wood seat and legs",
+      "Integrated footrest",
+      "Counter and bar heights"
+    ],
+    "specifications": {
+      "Dimensions": "18 W × 18 D × 30 H in",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "White Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
+  },
+  {
+    "id": "light-terra-sconce",
+    "name": "Terra Wall Sconce",
+    "category": "lighting",
+    "price": 345,
+    "rating": 4.7,
+    "reviews": 61,
+    "inStock": true,
+    "dimensions": "8 W × 16 H × 6 D in",
+    "description": "Terracotta ceramic wall sconce with a warm glow. Hand-glazed in our North Carolina studio.",
+    "image": "/images/light-terra-sconce-1.jpg",
+    "images": [
+      "/images/light-terra-sconce-1.jpg",
+      "/images/light-terra-sconce-2.jpg"
+    ],
+    "sizes": [
+      "Small",
+      "Large"
+    ],
+    "features": [
+      "Hand-glazed terracotta ceramic",
+      "Warm LED glow",
+      "Hardwired installation",
+      "Made in North Carolina"
+    ],
+    "specifications": {
+      "Dimensions": "8 W × 16 H × 6 D in",
+      "Warranty": "2 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Terracotta",
+        "hex": "#9E4A2B"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
+  },
+  {
+    "id": "light-cedar-pendant",
+    "name": "Cedar Pendant Light",
+    "category": "lighting",
+    "price": 645,
+    "rating": 4.8,
+    "reviews": 52,
+    "inStock": true,
+    "dimensions": "20 W × 14 H in",
+    "description": "Oak wood pendant with a frosted glass diffuser. Warm, directional light over dining tables and islands.",
+    "image": "/images/light-cedar-pendant-1.jpg",
+    "images": [
+      "/images/light-cedar-pendant-1.jpg",
+      "/images/light-cedar-pendant-2.jpg"
+    ],
+    "sizes": [
+      "20 in",
+      "24 in"
+    ],
+    "features": [
+      "Solid oak shade",
+      "Frosted glass diffuser",
+      "Adjustable cord length",
+      "Hardwired installation"
+    ],
+    "specifications": {
+      "Dimensions": "20 W × 14 H in",
+      "Warranty": "2 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
+  },
+  {
+    "id": "light-ahora-lamp",
+    "name": "Ahora Table Lamp",
+    "category": "lighting",
+    "price": 285,
+    "rating": 4.6,
+    "reviews": 31,
+    "inStock": true,
+    "dimensions": "16 W × 24 H in",
+    "description": "Terracotta ceramic base with a linen drum shade. Warm bedside or console lighting.",
+    "image": "/images/light-ahora-lamp-1.jpg",
+    "images": [
+      "/images/light-ahora-lamp-1.jpg",
+      "/images/light-ahora-lamp-2.jpg"
+    ],
+    "sizes": [
+      "Standard",
+      "Large"
+    ],
+    "features": [
+      "Hand-glazed terracotta base",
+      "Linen drum shade",
+      "Table-top ready"
+    ],
+    "specifications": {
+      "Dimensions": "16 W × 24 H in",
+      "Warranty": "2 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Terracotta",
+        "hex": "#9E4A2B"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
+  },
+  {
+    "id": "deco-haven-rug",
+    "name": "Haven Wool Area Rug",
+    "category": "rugs-decor",
+    "price": 1295,
+    "originalPrice": 1595,
+    "rating": 4.9,
+    "reviews": 88,
+    "inStock": true,
+    "featured": true,
+    "dimensions": "8' × 10'",
+    "description": "Hand-knotted wool area rug in sandstone and alabaster tones. Soft underfoot, durable for high-traffic areas.",
+    "image": "/images/deco-haven-rug-1.jpg",
+    "images": [
+      "/images/deco-haven-rug-1.jpg",
+      "/images/deco-haven-rug-2.jpg"
+    ],
+    "sizes": [
+      "5' × 8'",
+      "8' × 10'",
+      "9' × 12'"
+    ],
+    "features": [
+      "Hand-knotted wool",
+      "Sandstone and alabaster tones",
+      "Low-pile, durable",
+      "Rug pad recommended"
+    ],
+    "specifications": {
+      "Dimensions": "8' × 10'",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Sandstone",
+        "hex": "#EBE2D4"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
+  },
+  {
+    "id": "deco-cinder-vase",
+    "name": "Cinder Ceramic Vase",
+    "category": "rugs-decor",
+    "price": 85,
+    "rating": 4.6,
+    "reviews": 24,
+    "inStock": true,
+    "dimensions": "10 H × 6 W in",
+    "description": "Hand-thrown ceramic vase with a matte terracotta glaze. Sculptural accent for consoles and shelves.",
+    "image": "/images/deco-cinder-vase-1.jpg",
+    "images": [
+      "/images/deco-cinder-vase-1.jpg",
+      "/images/deco-cinder-vase-2.jpg"
+    ],
+    "sizes": [
+      "Standard"
+    ],
+    "features": [
+      "Hand-thrown ceramic",
+      "Matte terracotta glaze",
+      "Made in North Carolina"
+    ],
+    "specifications": {
+      "Dimensions": "10 H × 6 W in",
+      "Warranty": "1 Year",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Terracotta",
+        "hex": "#9E4A2B"
+      }
+    ]
+  },
+  {
+    "id": "deco-silk-throw",
+    "name": "Silk Linen Throw Blanket",
+    "category": "rugs-decor",
+    "price": 165,
+    "rating": 4.7,
+    "reviews": 43,
+    "inStock": true,
+    "dimensions": "50 × 60 in",
+    "description": "Lightweight silk-linen throw blanket with a hand-rolled hem. Drape over a sofa or armchair.",
+    "image": "/images/deco-silk-throw-1.jpg",
+    "images": [
+      "/images/deco-silk-throw-1.jpg",
+      "/images/deco-silk-throw-2.jpg"
+    ],
+    "sizes": [
+      "Standard"
+    ],
+    "features": [
+      "Silk-linen blend",
+      "Hand-rolled hem",
+      "Lightweight"
+    ],
+    "specifications": {
+      "Dimensions": "50 × 60 in",
+      "Warranty": "1 Year",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "Oatmeal",
+        "hex": "#E6DFD5"
+      },
+      {
+        "name": "Alabaster",
+        "hex": "#F5EFE6"
+      }
+    ]
+  },
+  {
+    "id": "deco-cedar-mirror",
+    "name": "Cedar Leaning Mirror",
+    "category": "rugs-decor",
+    "price": 495,
+    "rating": 4.7,
+    "reviews": 22,
+    "inStock": true,
+    "dimensions": "30 W × 66 H in",
+    "description": "Full-length leaning mirror in a solid oak frame. Casual elegance for bedrooms and entryways.",
+    "image": "/images/deco-cedar-mirror-1.jpg",
+    "images": [
+      "/images/deco-cedar-mirror-1.jpg",
+      "/images/deco-cedar-mirror-2.jpg"
+    ],
+    "sizes": [
+      "30 × 66 in"
+    ],
+    "features": [
+      "Solid oak frame",
+      "Full-length beveled mirror",
+      "Leaning or wall-mount"
+    ],
+    "specifications": {
+      "Dimensions": "30 W × 66 H in",
+      "Warranty": "5 Years",
+      "Delivery": "Standard Delivery",
+      "Origin": "Made in North Carolina"
+    },
+    "colors": [
+      {
+        "name": "White Oak",
+        "hex": "#D2C7B8"
+      },
+      {
+        "name": "Walnut",
+        "hex": "#5C4033"
+      }
+    ]
+  }
+];
+
+export const categories = [
+  {
+    "key": "all",
+    "label": "All Products"
+  },
+  {
+    "key": "bedroom",
+    "label": "Beds"
+  },
+  {
+    "key": "living-room",
+    "label": "Sofas & Seating"
+  },
+  {
+    "key": "dining-tables",
+    "label": "Dining & Tables"
+  },
+  {
+    "key": "coffee-tables",
+    "label": "Coffee Tables"
+  },
+  {
+    "key": "office",
+    "label": "Office Stools & Desks"
+  },
+  {
+    "key": "lighting",
+    "label": "Lighting"
+  },
+  {
+    "key": "rugs-decor",
+    "label": "Rugs & Decor"
+  }
+];

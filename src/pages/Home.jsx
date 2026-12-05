@@ -4,7 +4,7 @@ import { products } from "../data/products"
 import { ArrowRight, ShieldCheck, Truck, Sparkles } from "lucide-react"
 
 const img = (id, width = 1200) =>
-  `https://unsplash.com{id}?auto=format&fit=crop&w=${width}&q=85`
+  `https://https://unsplash.com/photo-{id}?auto=format&fit=crop&w=${width}&q=85`
 
 const ROOM_SHOWCASE = [
   {

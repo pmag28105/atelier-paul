@@ -4,15 +4,20 @@ import { ProductCard } from "../components/catalog/ProductCard"
 import { products, categories } from "../data/products"
 import { ChevronDown, ArrowRight, Sparkles, Check } from "lucide-react"
 
-// Fallback hero imagery by category key (uses category.image if defined in products.js)
+const heroImg = (id) =>
+  "https://https://unsplash.com/photo-" + id + "?auto=format&fit=crop&w=2000&q=80"
+
 const CATEGORY_HERO_IMAGES = {
-  all: "https://unsplash.com",
-  bedroom: "https://unsplash.com",
-  living: "https://unsplash.com",
-  dining: "https://unsplash.com",
-  decor: "https://unsplash.com",
-  lighting: "https://unsplash.com",
-  office: "https://unsplash.com",
+  all: heroImg("1618221195710-dd6b41faaea6"),
+  bedroom: heroImg("1616594039964-ae9021a400a0"),
+  living: heroImg("1586023492125-27b2c045efd7"),
+  "living-room": heroImg("1586023492125-27b2c045efd7"),
+  dining: heroImg("1617806118233-18e1de247200"),
+  "dining-tables": heroImg("1617806118233-18e1de247200"),
+  "coffee-tables": heroImg("1533090481720-856c6e3c1fdc"),
+  office: heroImg("1524758631624-e2822e304c36"),
+  lighting: heroImg("1513506003901-1e6a229e2d15"),
+  "rugs-decor": heroImg("1615874959474-d609969a20ed"),
 }
 
 export function Shop() {
@@ -60,7 +65,6 @@ export function Shop() {
     return filtered
   }, [category, isAllView, sortBy, activeFilters])
 
-  // Group products by category for the Burrow-style editorial showcase on "All Products"
   const groupedSections = useMemo(() => {
     return categories
       .filter((cat) => cat.key !== "all")
@@ -87,7 +91,6 @@ export function Shop() {
 
   return (
     <div className="min-h-screen bg-alabaster-50">
-      {/* Full-Width Editorial Hero Banner */}
       <section className="relative h-[340px] md:h-[420px] w-full overflow-hidden bg-espresso-900">
         <img
           src={heroImage}
@@ -110,7 +113,6 @@ export function Shop() {
         </div>
       </section>
 
-      {/* Quick-Jump Category Bar */}
       <nav
         aria-label="Furniture categories"
         className="sticky top-0 z-20 bg-white/95 backdrop-blur-md border-b border-alabaster-200"
@@ -118,11 +120,12 @@ export function Shop() {
         <div className="max-w-7xl mx-auto px-6 py-3.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
           <Link
             to="/shop"
-            className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
-              isAllView
+            className={
+              "px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all " +
+              (isAllView
                 ? "bg-espresso-900 text-white shadow-sm"
-                : "bg-alabaster-100 text-espresso-700 hover:bg-alabaster-200"
-            }`}
+                : "bg-alabaster-100 text-espresso-700 hover:bg-alabaster-200")
+            }
           >
             All Collections
           </Link>
@@ -134,12 +137,13 @@ export function Shop() {
               return (
                 <Link
                   key={cat.key}
-                  to={`/shop/${cat.key}`}
-                  className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
-                    active
+                  to={"/shop/" + cat.key}
+                  className={
+                    "px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all " +
+                    (active
                       ? "bg-espresso-900 text-white shadow-sm"
-                      : "bg-alabaster-100 text-espresso-700 hover:bg-alabaster-200"
-                  }`}
+                      : "bg-alabaster-100 text-espresso-700 hover:bg-alabaster-200")
+                  }
                 >
                   {cat.label}
                 </Link>
@@ -148,7 +152,6 @@ export function Shop() {
         </div>
       </nav>
 
-      {/* Filter Pills & Sort Controls */}
       <section className="py-6 px-6 bg-alabaster-50 border-b border-alabaster-200/80">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-2">
@@ -162,11 +165,12 @@ export function Shop() {
                 <button
                   key={filter.key}
                   onClick={() => toggleFilter(filter.key)}
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all ${
-                    isSelected
+                  className={
+                    "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium transition-all " +
+                    (isSelected
                       ? "bg-terracotta-600 text-white shadow-sm"
-                      : "bg-white border border-alabaster-300 text-espresso-700 hover:border-espresso-900"
-                  }`}
+                      : "bg-white border border-alabaster-300 text-espresso-700 hover:border-espresso-900")
+                  }
                 >
                   {isSelected && <Check className="w-3.5 h-3.5" />}
                   {filter.label}
@@ -212,11 +216,9 @@ export function Shop() {
         </div>
       </section>
 
-      {/* Main Catalog Showcase */}
       <main className="py-12 px-6">
         <div className="max-w-7xl mx-auto">
           {isDefaultView && groupedSections.length > 0 ? (
-            /* Curated Category Rows (Burrow-inspired layout) */
             <div className="space-y-16">
               {groupedSections.map((section) => (
                 <section key={section.key} className="space-y-6">
@@ -233,4 +235,51 @@ export function Shop() {
                     </div>
 
                     <Link
-                      to={`/shop/${section.key}`}
+                      to={"/shop/" + section.key}
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-espresso-900 hover:text-terracotta-600 transition-colors"
+                    >
+                      <span>View all ({section.items.length})</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+                    {section.items.slice(0, 4).map((product) => (
+
+                      <ProductCard key={product.id} product={product} />
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+          ) : filteredProducts.length > 0 ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-6 gap-y-10">
+              {filteredProducts.map((product) => (
+                <ProductCard key={product.id} product={product} />
+              ))}
+            </div>
+          ) : (
+            <div className="text-center py-24 bg-white rounded-2xl border border-alabaster-200">
+              <Sparkles className="w-8 h-8 text-terracotta-500 mx-auto mb-3" />
+              <h3 className="text-xl font-display font-semibold text-espresso-900 mb-1">
+                No matching pieces found
+              </h3>
+              <p className="text-espresso-600 text-sm mb-5">
+                Try clearing a filter or exploring another collection.
+              </p>
+              <button
+                onClick={() => {
+                  setActiveFilters([])
+                  setSortBy("featured")
+                }}
+                className="px-5 py-2.5 rounded-full bg-espresso-900 text-white text-sm font-medium hover:bg-terracotta-600 transition-colors"
+              >
+                Reset Filters
+              </button>
+            </div>
+          )}
+        </div>
+      </main>
+    </div>
+  )
+}

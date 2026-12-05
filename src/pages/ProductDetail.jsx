@@ -325,10 +325,6 @@ export function ProductDetail() {
               </div>
             </div>
 
-            {/* Craftsmanship & Features */}
-            {product.features && (
-              <div className="border-t border-alabaster-200 pt-6">
-                <h3 className="font-sans font-semibold text-sm uppercase tracking-wider text-espresso-900 mb-4">
             {/* Specifications */}
             {product.specifications && (
               <div className="border-t border-alabaster-200 pt-6">
